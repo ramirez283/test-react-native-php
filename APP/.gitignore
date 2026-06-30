@@ -1,0 +1,7 @@
+node_modules/
+android/build/
+ios/build/
+ios/Pods/
+coverage/
+.DS_Store
+*.log

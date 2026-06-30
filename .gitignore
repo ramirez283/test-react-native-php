@@ -1,0 +1,27 @@
+# Laravel
+LMS/vendor/
+LMS/.env
+LMS/storage/logs/*.log
+LMS/storage/framework/cache/
+LMS/storage/framework/sessions/
+LMS/storage/framework/views/
+LMS/bootstrap/cache/*.php
+LMS/public/hot
+LMS/public/storage
+
+# React Native
+APP/node_modules/
+APP/.gradle/
+APP/android/build/
+APP/android/app/build/
+APP/ios/build/
+APP/ios/Pods/
+APP/ios/DerivedData/
+APP/.expo/
+APP/dist/
+
+# General
+.DS_Store
+Thumbs.db
+*.zip
+*.7z
