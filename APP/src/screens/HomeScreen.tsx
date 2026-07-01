@@ -29,6 +29,7 @@ export function HomeScreen() {
   const handleLoadGrades = async () => {
     setLoading(true);
     setError(null);
+    setData(null);
 
     try {
       const result = await getStudentGrades(STUDENT_ID);
@@ -79,6 +80,11 @@ export function HomeScreen() {
 
       {data !== null && !loading && (
         <>
+          <View style={styles.studentCard}>
+            <Text style={styles.studentName}>{data.student.name}</Text>
+            <Text style={styles.studentEmail}>{data.student.email}</Text>
+          </View>
+
           {data.courses.length === 0 ? (
             <View style={styles.emptyContainer}>
               <Text style={styles.emptyText}>Este alumno no tiene cursos inscritos.</Text>
@@ -185,5 +191,23 @@ const styles = StyleSheet.create({
     color: '#ffffff',
     fontSize: 32,
     fontWeight: '700',
+  },
+  studentCard: {
+    marginTop: 24,
+    width: '100%',
+    padding: 16,
+    borderRadius: 12,
+    backgroundColor: '#ffffff',
+    alignItems: 'center',
+  },
+  studentName: {
+    fontSize: 18,
+    fontWeight: '700',
+    color: '#111827',
+  },
+  studentEmail: {
+    fontSize: 13,
+    color: '#6b7280',
+    marginTop: 2,
   },
 });
