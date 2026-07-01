@@ -25,10 +25,6 @@
 ## Qué modificó la IA
 
 - Identificó y corrigió bugs en el código escrito manualmente:
-  - `$student->grades` → `$student->courses` en el servicio (propiedad incorrecta del modelo).
-  - `$course->title` → `$course->name` (el modelo `Course` no tiene campo `title`).
-  - Eliminó inyección de `UserRepository` sin usar en el controlador.
-  - Agregó prop `onPress` faltante en `CourseCard` que causaba error de TypeScript.
   - Agregó tipo genérico `<Course>` a `FlatList` para eliminar error de tipado implícito.
   - `APP/src/components/CourseCard.tsx` — Interfaz actualizada por IA.
   - `APP/src/components/ActivityItem.tsx` — Interfaz actualizada por IA.
