@@ -45,6 +45,7 @@ class StudentGradeService
             ];
         });
 
+        // Return the structured data including student info, courses, and general average
         return [
             'id'              => $student->id,
             'name'            => $student->name,

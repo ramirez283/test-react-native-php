@@ -11,6 +11,7 @@ class StudentGradeResource extends JsonResource
 
     public function toArray(Request $request): array
     {
+        // Transform the resource into an array with the desired structure TypeScript expects
         return [
             'student' => [
                 'id'    => $this->resource['id'],
