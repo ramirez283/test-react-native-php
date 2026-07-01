@@ -12,8 +12,10 @@ LMS/public/storage
 # React Native
 APP/node_modules/
 APP/.gradle/
+APP/android/.gradle/
 APP/android/build/
 APP/android/app/build/
+APP/android/app/.cxx/
 APP/ios/build/
 APP/ios/Pods/
 APP/ios/DerivedData/

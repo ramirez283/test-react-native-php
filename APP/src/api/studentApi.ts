@@ -4,7 +4,8 @@ import type { GradeResponse } from '@/types';
 export const getStudentGrades = async (
   studentId: number,
 ): Promise<GradeResponse> => {
-  void httpClient;
-  void studentId;
-  throw new Error('Not implemented');
+
+  const response = await httpClient.get<GradeResponse>(`/students/${studentId}/grades`);
+  return response.data;
+
 };
